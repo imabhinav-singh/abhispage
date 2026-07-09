@@ -1,0 +1,33 @@
+.panel {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.school {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.degree {
+  color: var(--text-dim);
+  font-size: 14.5px;
+}
+
+.cpi {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--teal);
+  text-align: right;
+}
+
+.cpi .num {
+  font-size: 22px;
+  font-weight: 600;
+  display: block;
+}
